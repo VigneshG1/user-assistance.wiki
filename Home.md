@@ -1,7 +1,7 @@
 # Table of Contents
-1. [Title of my doc](Title-of-my-doc)
-2. [Subtitle of my doc](Subtitle-of-my-doc)
-
+1. [Title of my doc](#Title-of-my-doc)
+2. [Subtitle of my doc](#Subtitle-of-my-doc)
+3. [Subsubtitle](#Subsubtitle)
 
 
 
@@ -9,6 +9,7 @@ Welcome to the user-assistance wiki!
 
 # Title of my doc
 ## Subtitle of my doc
+### Sub-subtitle
 
 | col 1 | col 2 |
 --- | -- |
